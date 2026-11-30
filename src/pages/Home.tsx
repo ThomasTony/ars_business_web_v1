@@ -13,7 +13,7 @@ import Testimonials from '../sections/TestimonialsSection';
 import AppointmentSection from '../sections/AppointmentSection';
 import BlogSection from '../sections/BlogSection';
 
-import useGsapAnimations from '../hooks/useGSAPAnimations';
+import useGsapAnimations from "../hooks/useGsapAnimations";
 
 export default function Home() {
   useGsapAnimations();
