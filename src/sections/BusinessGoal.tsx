@@ -1,5 +1,9 @@
 
 import React from 'react';
+import consultancyIcon from '../assets/images/about/icons/01.svg'
+import supportIcon from '../assets/images/about/icons/02.svg'
+import businessImage from '../assets/images/business-goal/02.webp'
+import businessImageSmall from '../assets/images/business-goal/01.webp'
 
 const BusinessGoal: React.FC = () => {
     return (
@@ -19,17 +23,17 @@ const BusinessGoal: React.FC = () => {
 
                             {[
                                 {
-                                    icon: '01.svg',
+                                    icon: consultancyIcon,
                                     title: 'Best Business Consulting'
                                 },
                                 {
-                                    icon: '02.svg',
+                                    icon: supportIcon,
                                     title: '24/7 Customer Support'
                                 }
                             ].map((item) => (
                                 <div className="signle-consultancy mb--30" key={item.title}>
                                     <div className="icon">
-                                        <img src={`/assets/images/about/icons/${item.icon}`} alt="" />
+                                        <img src={item.icon} alt="" />
                                     </div>
                                     <div className="information">
                                         <h4 className="title">{item.title}</h4>
@@ -70,10 +74,10 @@ const BusinessGoal: React.FC = () => {
                     <div className="col-lg-6">
                         <div className="thumbnail-business-area-right-two">
                             <div className="large-thumbnail">
-                                <img src="/assets/images/business-goal/02.webp" alt="Business" />
+                                <img src={businessImage} alt="Business" />
                             </div>
                             <div className="small-thumbnail images-r">
-                                <img src="/assets/images/business-goal/01.webp" alt="Business" />
+                                <img src={businessImageSmall} alt="Business" />
                             </div>
                         </div>
                     </div>

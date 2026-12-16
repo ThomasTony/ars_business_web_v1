@@ -1,11 +1,16 @@
 
 import React from 'react';
+import CountUp from '../components/CountUp'
+import projectIcon from '../assets/images/counterup/icon/01.svg'
+import mediaIcon from '../assets/images/counterup/icon/02.svg'
+import expertIcon from '../assets/images/counterup/icon/03.svg'
+import clientIcon from '../assets/images/counterup/icon/04.svg'
 
 const counters = [
-    { icon: '01.svg', count: '199', label: 'Successful Projects' },
-    { icon: '02.svg', count: '300', label: 'Media Activities' },
-    { icon: '03.svg', count: '699', label: 'Skilled Experts' },
-    { icon: '04.svg', count: '120', label: 'Happy Clients' }
+    { icon: projectIcon, count: 199, label: 'Successful Projects' },
+    { icon: mediaIcon, count: 300, label: 'Media Activities' },
+    { icon: expertIcon, count: 699, label: 'Skilled Experts' },
+    { icon: clientIcon, count: 120, label: 'Happy Clients' }
 ];
 
 const CounterSection: React.FC = () => {
@@ -18,14 +23,14 @@ const CounterSection: React.FC = () => {
                             <div className={`single-counter ${index > 0 ? 'pl--10' : ''}`}>
                                 <div className="icon">
                                     <img
-                                        src={`/assets/images/counterup/icon/${counter.icon}`}
-                                        alt="Business counter"
+                                        src={counter.icon}
+                                        alt=""
                                     />
                                 </div>
 
                                 <div className="counter-details">
                                     <h2 className="counter title">
-                                        <span className="odometer" data-count={counter.count}>00</span>+
+                                        <CountUp className="odometer" value={counter.count} />+
                                     </h2>
                                     <p className="disc">{counter.label}</p>
                                 </div>

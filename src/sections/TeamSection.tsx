@@ -1,12 +1,16 @@
 
 import React from 'react';
+import teamMemberOne from '../assets/images/team/04.webp'
+import teamMemberTwo from '../assets/images/team/05.webp'
+import teamMemberThree from '../assets/images/team/06.webp'
+import teamMemberFour from '../assets/images/team/07.webp'
 
 const team = [
-    { image: '04.webp', name: 'Archer Graham', role: 'Founder' },
-    { image: '05.webp', name: 'Amelia Clover', role: 'Co-Founder' },
-    { image: '06.webp', name: 'Beckett Hayden', role: 'Deputy Manager' },
-    { image: '07.webp', name: 'Julian Wyat', role: 'Finance Manager' },
-    { image: '07.webp', name: 'Julian Wyat', role: 'Finance Manager' }
+    { image: teamMemberOne, name: 'Archer Graham', role: 'Founder' },
+    { image: teamMemberTwo, name: 'Amelia Clover', role: 'Co-Founder' },
+    { image: teamMemberThree, name: 'Beckett Hayden', role: 'Deputy Manager' },
+    { image: teamMemberFour, name: 'Julian Wyat', role: 'Finance Manager' },
+    { image: teamMemberFour, name: 'Julian Wyat', role: 'Finance Manager' }
 ];
 
 const TeamSection: React.FC = () => {
@@ -33,7 +37,7 @@ const TeamSection: React.FC = () => {
                                             <div className="team-image-area">
                                                 <a href="/team-details">
                                                     <img
-                                                        src={`/assets/images/team/${member.image}`}
+                                                        src={member.image}
                                                         alt={member.name}
                                                     />
                                                     <div className="team-social">

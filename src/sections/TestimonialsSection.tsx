@@ -1,19 +1,20 @@
 
 import React from 'react';
+import testimonialImage from '../assets/images/testimonials/01.webp'
 
 const testimonials = [
     {
-        image: '01.webp',
+        image: testimonialImage,
         name: 'William Henry',
         position: 'Designer at Vertex Agency'
     },
     {
-        image: '01.webp',
+        image: testimonialImage,
         name: 'William Henry',
         position: 'Designer at Vertex Agency'
     },
     {
-        image: '01.webp',
+        image: testimonialImage,
         name: 'William Henry',
         position: 'Designer at Vertex Agency'
     }
@@ -55,7 +56,7 @@ const TestimonialsSection: React.FC = () => {
                                             <div className="testimonials-main-wrapper-two">
                                                 <div className="left-thumbnail">
                                                     <img
-                                                        src={`/assets/images/testimonials/${item.image}`}
+                                                        src={item.image}
                                                         alt="Testimonial"
                                                     />
                                                 </div>

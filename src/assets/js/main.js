@@ -45,18 +45,12 @@
       rtsJs.sideMenu();
       rtsJs.searchOption();
       rtsJs.vedioActivation();
-      rtsJs.portfoliobounceAnimation();
-      rtsJs.commonAnimation();
-      rtsJs.imageSlideGsap();
+      // GSAP animations are owned by the React hook so they initialize after render.
       rtsJs.swiperActivation();
-      rtsJs.odoMeter();
-      rtsJs.splitText();
       rtsJs.backToTopInit();
       rtsJs.stickyHeader();
       rtsJs.galleryPopUpmag();
-      rtsJs.gsapAnimationImageScale();
       rtsJs.radialProgress();
-      rtsJs.containerResize();
       rtsJs.wowActive();
       rtsJs.bgData();
     },
@@ -1686,7 +1680,6 @@
   rtsJs.m();
 
 })(jQuery, window)
-
 
 
 

@@ -1,5 +1,16 @@
 
 import React from 'react';
+import bannerShapeOne from '../assets/images/banner/shape/01.webp'
+import bannerShapeTwo from '../assets/images/banner/shape/02.webp'
+import bannerShapeThree from '../assets/images/banner/shape/03.webp'
+import bannerShapeFour from '../assets/images/banner/shape/04.webp'
+
+const bannerShapes = [
+    bannerShapeOne,
+    bannerShapeTwo,
+    bannerShapeThree,
+    bannerShapeFour,
+]
 
 const slides = [
     {
@@ -52,7 +63,7 @@ const HeroSection: React.FC = () => {
                                     {[1, 2, 3, 4].map((number) => (
                                         <div className={`shape shape-${['one', 'two', 'three', 'four'][number - 1]}`} key={number}>
                                             <img
-                                                src={`/assets/images/banner/shape/0${number}.webp`}
+                                                src={bannerShapes[number - 1]}
                                                 alt="Banner shape"
                                             />
                                         </div>

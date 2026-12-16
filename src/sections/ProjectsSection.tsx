@@ -1,10 +1,12 @@
 
 import React from 'react';
+import projectImageOne from '../assets/images/project/01.webp'
+import projectImageTwo from '../assets/images/project/02.webp'
 
 const projects = [
-    { image: '01.webp', title: 'Business Growth' },
-    { image: '02.webp', title: 'Startup Solution' },
-    { image: '01.webp', title: 'Marketing Growth' }
+    { image: projectImageOne, title: 'Business Growth' },
+    { image: projectImageTwo, title: 'Startup Solution' },
+    { image: projectImageOne, title: 'Marketing Growth' }
 ];
 
 const ProjectsSection: React.FC = () => {
@@ -36,7 +38,7 @@ const ProjectsSection: React.FC = () => {
                                             <div className="project-style-one">
                                                 <a href="/project-details" className="thumbnail">
                                                     <img
-                                                        src={`/assets/images/project/${project.image}`}
+                                                        src={project.image}
                                                         alt={project.title}
                                                     />
                                                 </a>

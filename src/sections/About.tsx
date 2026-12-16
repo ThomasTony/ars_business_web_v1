@@ -6,6 +6,7 @@ import smallImage from '../assets/images/about/05.webp'
 import signature from '../assets/images/about/sign.svg'
 import shapeOne from '../assets/images/about/shape/01.svg'
 import shapeTwo from '../assets/images/about/shape/02.svg'
+import CountUp from '../components/CountUp'
 
 export default function About() {
   return (
@@ -25,9 +26,10 @@ export default function About() {
 
               <div className="counter-about-area">
                 <h2 className="counter title">
-                  <span className="odometer" data-count={aboutData.experience}>
-                    00
-                  </span>
+                  <CountUp
+                    className="odometer"
+                    value={Number(aboutData.experience)}
+                  />
                   +
                 </h2>
 

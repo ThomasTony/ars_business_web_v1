@@ -1,11 +1,14 @@
 
 import React from 'react';
+import serviceIconOne from '../assets/images/service/icons/01.svg'
+import serviceIconTwo from '../assets/images/service/icons/02.svg'
+import serviceIconThree from '../assets/images/service/icons/03.svg'
 
 const services = [
-    { icon: '01.svg', title: 'Business Planning' },
-    { icon: '02.svg', title: 'Process Development' },
-    { icon: '03.svg', title: 'Strategy & Planning' },
-    { icon: '01.svg', title: 'Business Goal' }
+    { icon: serviceIconOne, title: 'Business Planning' },
+    { icon: serviceIconTwo, title: 'Process Development' },
+    { icon: serviceIconThree, title: 'Strategy & Planning' },
+    { icon: serviceIconOne, title: 'Business Goal' }
 ];
 
 const ServicesSection: React.FC = () => {
@@ -37,7 +40,7 @@ const ServicesSection: React.FC = () => {
                                                 <div className="single-service-signle-wrapper">
                                                     <div className="icons">
                                                         <img
-                                                            src={`/assets/images/service/icons/${service.icon}`}
+                                                            src={service.icon}
                                                             alt="Service"
                                                         />
                                                     </div>

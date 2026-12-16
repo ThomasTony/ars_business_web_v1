@@ -1,4 +1,10 @@
 import React from 'react';
+import CountUp from '../components/CountUp'
+import aboutImage from '../assets/images/about/04.webp'
+import teamImage from '../assets/images/about/05.webp'
+import signature from '../assets/images/about/sign.svg'
+import shapeOne from '../assets/images/about/shape/01.svg'
+import shapeTwo from '../assets/images/about/shape/02.svg'
 
 const AboutSection: React.FC = () => {
     return (
@@ -7,13 +13,13 @@ const AboutSection: React.FC = () => {
                 <div className="row align-items-center">
                     <div className="col-lg-6">
                         <div className="left-thumbnail-about-area-two">
-                            <img src="/assets/images/about/04.webp" alt="About" />
+                            <img src={aboutImage} alt="About" />
                             <div className="small-image">
-                                <img src="/assets/images/about/05.webp" alt="About" />
+                                <img src={teamImage} alt="About" />
                             </div>
                             <div className="counter-about-area">
                                 <h2 className="counter title">
-                                    <span className="odometer" data-count="25">00</span>+
+                                    <CountUp className="odometer" value={25} />+
                                 </h2>
                                 <span>Year of experience</span>
                             </div>
@@ -66,7 +72,7 @@ const AboutSection: React.FC = () => {
                                 </div>
 
                                 <div className="sign-area">
-                                    <img src="/assets/images/about/sign.svg" alt="Signature" />
+                                    <img src={signature} alt="Signature" />
                                 </div>
                             </div>
                         </div>
@@ -75,8 +81,8 @@ const AboutSection: React.FC = () => {
             </div>
 
             <div className="shape-area">
-                <img src="/assets/images/about/shape/01.svg" alt="" className="one" />
-                <img src="/assets/images/about/shape/02.svg" alt="" className="two" />
+                <img src={shapeOne} alt="" className="one" />
+                <img src={shapeTwo} alt="" className="two" />
             </div>
         </div>
     );

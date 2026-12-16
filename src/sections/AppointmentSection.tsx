@@ -1,5 +1,6 @@
 
 import React from 'react';
+import appointmentImage from '../assets/images/appoinment/01.webp'
 
 const AppointmentSection: React.FC = () => {
     const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
@@ -73,7 +74,7 @@ const AppointmentSection: React.FC = () => {
                     <div className="col-lg-5">
                         <div className="appoinment-thumbnail">
                             <img
-                                src="/assets/images/appoinment/01.webp"
+                                src={appointmentImage}
                                 alt="Appointment"
                             />
                         </div>

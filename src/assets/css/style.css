@@ -8808,7 +8808,7 @@ header.header--sticky.sticky .nav-area ul li.main-nav {
     padding-left: 0;
   }
 }
-@mediaonly screen and (max-width: 479px) {
+@media only screen and (max-width: 479px) {
   .banner-seven-inner-content .title span {
     font-size: 46px;
   }
@@ -35315,4 +35315,3 @@ body.business-intelligence-2 .footer-twenty-one a:focus-visible {
 .rts-service-area.intelligence-2 {
   padding-top: 80px;
 }
-

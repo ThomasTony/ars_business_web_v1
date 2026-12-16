@@ -6,6 +6,17 @@ import 'swiper/css'
 import 'swiper/css/navigation'
 
 import { bannerSlides } from '../data/banner'
+import bannerShapeOne from '../assets/images/banner/shape/01.webp'
+import bannerShapeTwo from '../assets/images/banner/shape/02.webp'
+import bannerShapeThree from '../assets/images/banner/shape/03.webp'
+import bannerShapeFour from '../assets/images/banner/shape/04.webp'
+
+const bannerShapes = [
+  bannerShapeOne,
+  bannerShapeTwo,
+  bannerShapeThree,
+  bannerShapeFour,
+]
 
 export default function Banner() {
   return (
@@ -73,7 +84,7 @@ export default function Banner() {
                     ][shape - 1]}`}
                   >
                     <img
-                      src={`/assets/images/banner/shape/0${shape}.webp`}
+                      src={bannerShapes[shape - 1]}
                       alt=""
                     />
                   </div>

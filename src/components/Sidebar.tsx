@@ -1,4 +1,6 @@
 
+import logo from '../assets/images/logo/01.svg'
+
 type SidebarProps = {
   isOpen: boolean
   onClose: () => void
@@ -37,7 +39,7 @@ export default function Sidebar({
           <a className="logo-1" href="/" onClick={onClose}>
             <img
               className="logo"
-              src="/assets/images/logo/01.svg"
+              src={logo}
               alt="Invena Logo"
             />
           </a>

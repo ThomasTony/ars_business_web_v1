@@ -1,8 +1,21 @@
 
 import React from 'react';
+import clientOne from '../assets/images/client/1.webp'
+import clientTwo from '../assets/images/client/2.webp'
+import clientThree from '../assets/images/client/3.webp'
+import clientFour from '../assets/images/client/4.webp'
+import clientFive from '../assets/images/client/5.webp'
+import clientSix from '../assets/images/client/6.webp'
 
 const ClientsSection: React.FC = () => {
-    const clients = [1, 2, 3, 4, 5, 6];
+    const clients = [
+        { image: clientOne, label: 'Client 1' },
+        { image: clientTwo, label: 'Client 2' },
+        { image: clientThree, label: 'Client 3' },
+        { image: clientFour, label: 'Client 4' },
+        { image: clientFive, label: 'Client 5' },
+        { image: clientSix, label: 'Client 6' },
+    ];
 
     return (
         <div className="rts-trusted-client rts-section-gapBottom">
@@ -18,10 +31,10 @@ const ClientsSection: React.FC = () => {
                 <div className="row">
                     <div className="client-wrapper-one">
                         {clients.map((client) => (
-                            <a href="#" key={client} aria-label={`Client ${client}`}>
+                            <a href="#" key={client.label} aria-label={client.label}>
                                 <img
-                                    src={`/assets/images/client/${client}.webp`}
-                                    alt={`Client ${client}`}
+                                    src={client.image}
+                                    alt=""
                                 />
                             </a>
                         ))}

@@ -1,5 +1,7 @@
 
 import { navigationLinks } from '../data/navigation'
+import logo from '../assets/images/logo/01.svg'
+import icon from '../assets/images/icons/01.svg'
 
 type HeaderProps = {
   onSearch?: () => void
@@ -21,7 +23,7 @@ export default function Header({
               <div className="thumbnail">
                 <a href="/">
                   <img
-                    src="/assets/images/logo/01.svg"
+                    src={logo}
                     alt="Invena Logo"
                   />
                 </a>
@@ -77,7 +79,7 @@ export default function Header({
                   >
                     <img
                       className="menu-light"
-                      src="/assets/images/icons/01.svg"
+                      src={icon}
                       alt=""
                     />
                   </button>

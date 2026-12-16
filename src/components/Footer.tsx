@@ -1,5 +1,7 @@
 
 import { useState } from 'react'
+import footerDivider from '../assets/images/footer/01.svg'
+import footerContactLine from '../assets/images/footer/02.svg'
 
 export default function Footer() {
   const [email, setEmail] = useState('')
@@ -44,7 +46,7 @@ export default function Footer() {
                     <h5 className="title-main">Contact Us</h5>
 
                     <img
-                      src="/assets/images/footer/02.svg"
+                      src={footerContactLine}
                       alt=""
                       className="line"
                     />
@@ -109,7 +111,7 @@ export default function Footer() {
 
               <div className="wized-title">
                 <h5 className="title">Opening Hours</h5>
-                <img src="/assets/images/footer/01.svg" alt="" />
+                <img src={footerDivider} alt="" />
               </div>
 
               <div className="opening-time-inner">
@@ -143,7 +145,7 @@ export default function Footer() {
 
               <div className="wized-title">
                 <h5 className="title">Quick Links</h5>
-                <img src="/assets/images/footer/01.svg" alt="" />
+                <img src={footerDivider} alt="" />
               </div>
 
               <div className="quick-link-inner">
@@ -173,7 +175,7 @@ export default function Footer() {
 
               <div className="wized-title">
                 <h5 className="title">Get Updates</h5>
-                <img src="/assets/images/footer/01.svg" alt="" />
+                <img src={footerDivider} alt="" />
               </div>
 
               <div className="body">

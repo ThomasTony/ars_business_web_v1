@@ -1,29 +1,32 @@
 
 import React from 'react';
+import blogImageOne from '../assets/images/blog/01.webp'
+import blogImageTwo from '../assets/images/blog/02.webp'
+import blogImageThree from '../assets/images/blog/03.webp'
 
 const blogs = [
     {
-        image: '01.webp',
+        image: blogImageOne,
         title: 'Building a Brand That from Market Leaders'
     },
     {
-        image: '02.webp',
+        image: blogImageTwo,
         title: 'Transforming Your Best Of Approach to Business'
     },
     {
-        image: '03.webp',
+        image: blogImageThree,
         title: 'The quick settle tips of the new ages exist'
     },
     {
-        image: '01.webp',
+        image: blogImageOne,
         title: 'Building a Brand That from Market Leaders'
     },
     {
-        image: '02.webp',
+        image: blogImageTwo,
         title: 'Transforming Your Best Of Approach to Business'
     },
     {
-        image: '03.webp',
+        image: blogImageThree,
         title: 'The quick settle tips of the new ages exist'
     }
 ];
@@ -61,7 +64,7 @@ const BlogSection: React.FC = () => {
                                                 <div className="bottom-details">
                                                     <a href="/blog-details" className="thumbnail">
                                                         <img
-                                                            src={`/assets/images/blog/${blog.image}`}
+                                                            src={blog.image}
                                                             alt={blog.title}
                                                         />
                                                     </a>
