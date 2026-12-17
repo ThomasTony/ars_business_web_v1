@@ -19993,7 +19993,7 @@ body.with-sticky-item {
 .gallery-bg {
   background-image: url(../images/counterup/01.html);
   position: relative;
-  margin-top: -23%;
+  /* margin-top: -23%; */
 }
 @media only screen and (max-width: 991px) {
   .gallery-bg {
@@ -20750,7 +20750,7 @@ body.with-sticky-item {
 
 .counter-bg {
   background-image: url(../images/counterup/01.webp);
-  height: 762px;
+  /* height: 762px; */
   background-size: cover;
   background-repeat: no-repeat;
 }
