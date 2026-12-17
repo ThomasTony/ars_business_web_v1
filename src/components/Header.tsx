@@ -1,6 +1,6 @@
 
 import { navigationLinks } from '../data/navigation'
-import logo from '../assets/images/logo/01.svg'
+import logo from '../assets/images/logo/01_N1.svg'
 import icon from '../assets/images/icons/01.svg'
 
 type HeaderProps = {
@@ -24,7 +24,11 @@ export default function Header({
                 <a href="/">
                   <img
                     src={logo}
-                    alt="Invena Logo"
+                    alt="ARS Logo"
+                    style={{
+                      width: "70%",
+                      height: "100%"
+                    }}
                   />
                 </a>
               </div>

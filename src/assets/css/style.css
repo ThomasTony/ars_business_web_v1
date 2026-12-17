@@ -791,6 +791,13 @@ img {
   vertical-align: middle;
   max-width: 100%;
   height: auto;
+  vertical-align: middle;
+    max-width: 100%;
+    height: auto;
+    border-width: 0px;
+    border-style: none;
+    border-color: currentcolor;
+    border-image: none;
 }
 
 svg:not(:root) {
